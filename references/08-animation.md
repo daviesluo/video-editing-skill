@@ -27,16 +27,28 @@ every time in them comes from a word cue.
   The captions already carry the voice word for word, so a headline
   that copies the sentence says everything twice (the owner: "shouldn't
   each page's title be a summary of the narration? It is the same as the
-  voice word for word, so the two repeat each other"). A headline is the
-  point of its section in a few words (about 3 to 7), in the voice's
-  terms and naming what the voice names, never a different claim: over
-  "In 1940, Spain moved its clocks an hour forward and never moved them
-  back", a headline such as "Spain: an hour ahead since 1940". It comes
-  up whole as its section starts (a little ahead, as any reveal) and
-  stays through the section; never ahead of the fact it states, so a
-  headline whose fact the voice reaches later waits for that word. Two
-  wordings of one sentence on screen at once remain wrong: the headline
-  is short enough that it cannot read as a second transcript.
+  voice word for word, so the two repeat each other"; and again on
+  2026-12-09, after four parts in a row copied their voice: "never make
+  this mistake again"). A headline is the point of its section in a few
+  words (about 3 to 7), in the voice's terms and naming what the voice
+  names, never a different claim, and still a plain spoken phrase with a
+  verb, never colon shorthand (`10-covers.md`): over "In 1940, Spain
+  moved its clocks an hour forward and never moved them back", a
+  headline such as "Spain stayed an hour ahead". Plain spoken does not
+  mean the voice's sentence: it means a short line a person would say.
+  It comes up whole as its section starts (a little ahead, as any
+  reveal) and stays through the section; never ahead of the fact it
+  states, so a headline whose fact the voice reaches later waits for
+  that word. Two wordings of one sentence on screen at once remain
+  wrong: the headline is short enough that it cannot read as a second
+  transcript.
+  - **The test, done for every headline before the render and again in
+    review:** set each headline beside the sentence it sits over. It
+    fails if it shares a run of five or more words with that sentence,
+    or is most of the sentence's words in order. The only exceptions:
+    the hook headline (the question itself) and the end-card title (the
+    spoken call to action). `scenes.md` lists every headline next to its
+    sentence, so the check can be seen.
 - **A line built word by word is laid out whole from its first frame**,
   each word shown in its final place: a title assembled from the words
   so far ("It blew both.") re-centred at every word and dropped its

@@ -289,6 +289,12 @@ Pass one, every category, in this order:
 4. Type and layout: run ORPHANS=1 stills every 0.5 s; labels on lines or
    coasts, text over subjects, collisions, anything over the captions, key
    text outside x 90 to 960 / y 250 to 1,230, stray labels under end cards.
+   Every headline set beside the voice sentence it sits over (a table in
+   the report): one that shares a run of five or more words with its
+   sentence, or is most of its words in order, is a blocker (references/08,
+   "A headline sums up"); only the hook question and the end-card title
+   are exempt. Plain spoken headlines that copy the voice were passed by
+   four reviews in a row before the owner caught them.
 5. Captions against the voice: list the pages; at every phrase start compare
    the caption with the voiced onset (spectrogram for disputed words; pass:
    within 0.1 s).
