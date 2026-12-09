@@ -307,6 +307,13 @@ def run(episode, timeline, final_mp4, out_dir, ep_dir):
         say = say.get(episode.get("voice", {}).get("accent", "british"), {})
     wer, diffs = word_errors(script, heard, say)
     check("narration matches script (WER <= 3%)", wer <= 0.03, {"wer": round(wer, 4), "diffs": diffs})
+    # A headline sums up the voice, never copies it (08-animation.md): a
+    # shared run of five words with a sentence other than the hook and the
+    # call to action fails (headlines.py).
+    import headlines
+    copied = headlines.faults(Path(final_mp4).resolve().parent.parent)
+    if copied is not None:
+        check("headlines sum up the voice, never copy it", not copied, copied)
     unverified = [f["claim"] for f in episode.get("facts", []) if f.get("status") != "verified"]
     check("every on-screen or spoken fact verified", not unverified, unverified)
     missing = facts_logged(episode, Path(ep_dir) / "verification.md")

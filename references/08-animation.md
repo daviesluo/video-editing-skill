@@ -48,7 +48,9 @@ every time in them comes from a word cue.
     or is most of the sentence's words in order. The only exceptions:
     the hook headline (the question itself) and the end-card title (the
     spoken call to action). `scenes.md` lists every headline next to its
-    sentence, so the check can be seen.
+    sentence, so the check can be seen, and `pipeline/headlines.py
+    episodes/<id>` runs the same test on the scene file (before the
+    render, and again in QA).
 - **A line built word by word is laid out whole from its first frame**,
   each word shown in its final place: a title assembled from the words
   so far ("It blew both.") re-centred at every word and dropped its
