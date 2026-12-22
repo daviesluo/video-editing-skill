@@ -12,6 +12,13 @@ shows and checked by measurement.
   at the frame named by a cue and an offset (`cue: "hook$", offset: 0.2`).
   The title sits on it with the halo and the theme's light scrim, never a
   white panel, which reads as washed out.
+- **A cover that rides a person or a thing in the news shows it and names
+  it.** A clever line that only makes sense after watching is not a cover:
+  the owner sent back a joke from inside the film because nobody could tell
+  whom it was about. The face large, the object it hangs on (a book, a
+  product) drawn solid, with thickness, light and shadow, a few words that
+  read beside that face, and the name in the title. The photograph is
+  licensed, credited and not altered beyond the cut-out.
 - **The badge**: the series name and "Part N" in the accent, at x 100, y
   300.
 - **The title** under it: two or three lines at 96 to 108 px, weight 880,
