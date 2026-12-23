@@ -375,7 +375,9 @@ chores. The render helpers are the one exception to the model: a
 smaller one at low effort. An agent opened before a rule changed finishes the task in hand;
 new work goes to an agent opened under the rule. At most three at a time.
 A usage limit stops them all mid-task: record what was running in the
-ledger and resume each by message once it resets. While the owner waits
+ledger and resume each by message once it resets. A replaced cloud machine
+loses all that was never pushed: work in progress is pushed every few
+minutes (`references/13-review-and-agents.md`). While the owner waits
 to publish, everything goes into that deliverable, other reports are
 filed until it ships, and the owner hears promptly when a background step
 finishes. Agents write reports to files, never message the

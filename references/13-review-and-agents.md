@@ -123,6 +123,18 @@ exhausted, and then brief it from the old one's report file.
   with them. Record in the ledger what each was doing when it stopped;
   once the limit resets, resume each by message with its task, rather
   than spawning new ones that would rebuild their context.
+- **A cloud machine can be replaced mid-task, and takes with it whatever
+  was never pushed**: work in progress, scratch folders, ignored files, and
+  the agents' own memory (one film's whole build and an hour of another were
+  lost at once). So work in progress is on the remote within minutes, not
+  when it is ready: the main session pushes every builder's folder at a
+  fixed interval with a script, while the builder works; each builder keeps
+  a short progress file beside the film (done, decided, tried, next), so
+  that a new agent goes on from it; takes that cost credits go into a
+  tracked folder as soon as they are chosen; briefs and helper scripts
+  live in the repository, never only in a scratch folder. After a
+  replacement, first list what is on the remote, tell the owner plainly
+  what is gone, and only then rebuild it.
 - **A sub-agent's number is a claim until recomputed.** Recompute the
   numbers a decision rests on, and say which ones you checked.
 - **Agents write their report to a file** (the scratchpad, or the
